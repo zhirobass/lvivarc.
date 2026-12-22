@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+{% block nav %}<p><a href="{% url 'index' %}">&larr; Архітектура міста Львова</a></p>{% endblock %}
+{% block title %}{{ type.typeName }}{% endblock %}
+{% block content %}
+<div class="list-group">
+  {% for obj in list %}
+    <a class="list-group-item" href="{% url 'arcobj' obj.id %}">{{ obj.objName }}</a>
+  {% empty %}
+    <p>Поки що тут немає споруд.</p>
+  {% endfor %}
+</div>
+{% endblock %}

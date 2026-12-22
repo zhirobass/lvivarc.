@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+{% block nav %}<p><a href="{% url 'listobj' type.id %}">&larr; {{ type.typeName }}</a></p>{% endblock %}
+{% block title %}{{ obj.objName }}{% endblock %}
+{% block content %}
+{% if obj.image %}
+  <img src="{{ obj.image.url }}" alt="{{ obj.objName }}" class="img-responsive img-thumbnail center-block">
+{% endif %}
+{{ obj.descr|linebreaks }}
+{% if obj.curAddress %}<p>Сучасна адреса: {{ obj.curAddress }}</p>{% endif %}
+{% endblock %}

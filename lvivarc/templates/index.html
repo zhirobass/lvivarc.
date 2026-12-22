@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+{% block title %}Архітектура міста Львова{% endblock %}
+{% block content %}
+<div class="list-group">
+  {% for type in typelist %}
+    <a class="list-group-item" href="{% url 'listobj' type.id %}">{{ type.typeName }}</a>
+  {% endfor %}
+</div>
+{% endblock %}

@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Архітектура Львова</title>
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+</head>
+<body>
+  <div class="container">
+    {% block nav %}{% endblock %}
+    <div class="page-header text-center" style="font-family:Times; background-color:#eeeeff; padding:10px">
+      <h1>{% block title %}{% endblock %}</h1>
+    </div>
+    {% block content %}{% endblock %}
+  </div>
+</body>
+</html>
